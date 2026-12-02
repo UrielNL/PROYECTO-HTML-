@@ -1,0 +1,161 @@
+/* Estilo base */
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8f0;
+    color: #2c1e16;
+}
+
+/* Encabezado */
+#encabezado {
+    background-color: #3b1f0e;
+    color: #fff8f0;
+    border: 0.3rem solid #d97706;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+}
+
+#encabezado h1 {
+    font-size: 2.6rem;
+    text-align: center;
+    text-shadow: 0.2rem 0.2rem 0.3rem black;
+    margin: 0.5rem;
+}
+
+/* Navegacion */
+#navegacion ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+#navegacion ul li {
+    display: inline-block;
+    margin: 0.5rem;
+}
+
+#navegacion a:link {
+    color: white;
+    background-color: #5c3317;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border: 0.1rem solid #d97706;
+    border-radius: 0.5rem;
+}
+
+#navegacion a:visited {
+    color: #fdebd0;
+}
+
+#navegacion a:focus {
+    background-color: #d97706;
+    color: black;
+}
+
+#navegacion a:hover {
+    background-color: #d97706;
+    color: black;
+}
+
+#navegacion a:active {
+    background-color: #8b2e0b;
+    color: white;
+}
+
+/* Contenido principal */
+main {
+    padding: 1.5rem;
+}
+
+.titulo {
+    text-align: center;
+    color: #8b2e0b;
+    background-color: #fdebd0;
+    border: 0.2rem solid #d97706;
+    padding: 0.8rem;
+}
+
+/* Cuadros en cuadricula */
+.contenedor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.tarjeta {
+    background-color: white;
+    border: 0.2rem solid #d97706;
+    border-radius: 0.8rem;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    box-shadow: 0.2rem 0.2rem 0.6rem gray;
+}
+
+.tarjeta h3 {
+    color: #8b2e0b;
+    text-align: center;
+}
+
+.tarjeta img {
+    width: 100%;
+    border: 0.1rem solid #d97706;
+    border-radius: 0.5rem;
+}
+
+/* Tabla */
+.tabla-simple {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+    border: 0.2rem solid #8b2e0b;
+}
+
+.tabla-simple th, .tabla-simple td {
+    border: 0.1rem solid #8b2e0b;
+    padding: 0.8rem;
+    text-align: left;
+}
+
+.tabla-simple th {
+    background-color: #3b1f0e;
+    color: white;
+}
+
+.tabla-simple tr:nth-child(even) {
+    background-color: #fdebd0;
+}
+
+/* Pie de pagina */
+#pie-pagina {
+    background-color: #3b1f0e;
+    color: #fff8f0;
+    text-align: center;
+    padding: 2rem;
+    margin: 2rem 0 0 0;
+    border: 0.3rem solid #d97706;
+}
+
+#pie-pagina p {
+    margin: 0.5rem 0;
+}
+
+/* Pantalla movil */
+@media screen and (max-width: 900px) {
+    #encabezado {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-grid {
+        grid-template-columns: 1fr;
+    }
+}
